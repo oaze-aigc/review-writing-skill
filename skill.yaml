@@ -1,0 +1,7 @@
+name: review_writing
+version: 0.1.0
+trigger: 帮我写书评影评
+description: 书评影评——写有观点、有依据的书评与影评：不是剧情复述加「好看推荐」，而是提炼作品的核心命题，用文本/镜头细节支撑判断，并说清适合谁、不适合谁。
+language: zh-CN
+license: MIT
+author: oaze-aigc
